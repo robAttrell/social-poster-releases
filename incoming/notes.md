@@ -1,2 +1,2 @@
-- Social Poster now has its own menu in WordPress's admin (Profiles, Status, Users, App settings), and shows the app inside the admin screens.
-- A Full screen button (in the menu, and in the app's top bar) opens it on its own, as before; a WordPress link there leads back.
+- Restoring a backup from the Docker version now works in WordPress, keeps who can use which profiles, and leaves you signed in.
+- A backup file that's bigger than the server accepts now says so (and the limit is shown on the form), instead of "That form had expired".
