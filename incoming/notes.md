@@ -1,2 +1,4 @@
-- New: a **Connect Facebook** button on a profile's Settings page (Facebook Page section). Sign in at Facebook and choose your Page instead of copying a token from the Graph API Explorer. The first time, add the address shown under the button to your Meta app's Valid OAuth Redirect URIs.
-- Pasting a token still works as before.
+- New: **Connect** buttons for Threads, Instagram, Mastodon and Bluesky on a profile's Settings page. Sign in at the network instead of copying a token or app password.
+- Mastodon and Bluesky need no setup. Threads and Instagram need their app ID and secret from your Meta app (App settings → Meta app), and the address shown under the button added to the Meta app's list of return addresses.
+- Bluesky sign-in needs the site to be on a public https address.
+- Pasting tokens still works as before.
