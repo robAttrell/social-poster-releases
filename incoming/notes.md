@@ -1,4 +1,2 @@
-- New: **Connect** buttons for Threads, Instagram, Mastodon and Bluesky on a profile's Settings page. Sign in at the network instead of copying a token or app password.
-- Mastodon and Bluesky need no setup. Threads and Instagram need their app ID and secret from your Meta app (App settings → Meta app), and the address shown under the button added to the Meta app's list of return addresses.
-- Bluesky sign-in needs the site to be on a public https address.
-- Pasting tokens still works as before.
+- New: Connect Instagram can use Meta's **Unified login**. Put the login setup's ID in App settings → Meta app, and Instagram signs in through the main Meta app, with no separate Instagram app ID and secret. These connections don't expire.
+- Without a setup ID, Connect Instagram and pasted tokens work as before.
