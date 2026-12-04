@@ -1,1 +1,2 @@
-- Restoring a backup (and any form with a file) no longer says "That form had expired" or ends on the sw.js script: forms now go straight to the server instead of through the app's offline helper.
+- Fixes pages showing without styles on WordPress.com sites (and other hosts whose web server answers .css, .js and .jpg addresses itself): styles and scripts now load straight from the plugin's folder.
+- On those hosts, Instagram and Threads can now fetch the pictures for a post, and post thumbnails and the home-screen helper work.
