@@ -20,6 +20,8 @@ Plugins page, like any other plugin.
 
 ## Making a release
 
-Each release is tagged with its version (`v0.2.0`) and has the zip attached, named exactly
-`thirdplace-social-poster.zip`. The zip is built in the code repository with
-`php/tools/build-plugin.sh 0.2.0`. Draft and pre-release releases are never offered to sites.
+Put a new build in `incoming/` on `main`: `thirdplace-social-poster.zip` (from
+`php/tools/build-plugin.sh <version>` in the code repository), `version.txt` (the version, like
+`0.2.0`) and `notes.md` (what's new). The Release workflow checks the zip is that version, then
+publishes the release tagged `v<version>` with the zip attached. Sites see it within a few hours.
+Draft and pre-release releases are never offered to sites.

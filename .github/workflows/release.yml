@@ -1,0 +1,50 @@
+# Publishes a release when a new build lands in incoming/:
+#   incoming/thirdplace-social-poster.zip   the plugin, built by php/tools/build-plugin.sh
+#   incoming/version.txt                    its version, like 0.2.0
+#   incoming/notes.md                       what's new (shown on the release and in WordPress)
+# The release is tagged v<version>, with the zip attached under the name the plugin's updater looks for.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: ["incoming/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the build
+        id: build
+        run: |
+          set -eu
+          version=$(tr -d ' \r\n' < incoming/version.txt)
+          echo "$version" | grep -Eq '^[0-9]+(\.[0-9]+){1,3}$' || { echo "version.txt isn't a version: $version"; exit 1; }
+          # The zip must say the same version inside, or sites would offer the update forever.
+          unzip -p incoming/thirdplace-social-poster.zip thirdplace-social-poster/thirdplace-social-poster.php > header.php
+          grep -Eq "^ \* Version: +$version\$" header.php || { echo "The zip isn't version $version"; exit 1; }
+          grep -q "THIRDPLACE_SOCIAL_VERSION = '$version'" header.php || { echo "The zip's version constant isn't $version"; exit 1; }
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.build.outputs.version }}
+        run: |
+          set -eu
+          if gh release view "v$VERSION" > /dev/null 2>&1; then
+            echo "v$VERSION is already released; nothing to do."
+            exit 0
+          fi
+          gh release create "v$VERSION" incoming/thirdplace-social-poster.zip \
+            --title "$VERSION" --notes-file incoming/notes.md --target "$GITHUB_SHA"
