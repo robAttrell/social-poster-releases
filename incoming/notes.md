@@ -1,2 +1,1 @@
-- Restoring a backup from the Docker version now works in WordPress, keeps who can use which profiles, and leaves you signed in.
-- A backup file that's bigger than the server accepts now says so (and the limit is shown on the form), instead of "That form had expired".
+- Restoring a backup (and any form with a file) no longer says "That form had expired" or ends on the sw.js script: forms now go straight to the server instead of through the app's offline helper.
