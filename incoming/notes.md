@@ -1,2 +1,2 @@
-- Fixes pages showing without styles on WordPress.com sites (and other hosts whose web server answers .css, .js and .jpg addresses itself): styles and scripts now load straight from the plugin's folder.
-- On those hosts, Instagram and Threads can now fetch the pictures for a post, and post thumbnails and the home-screen helper work.
+- New: a **Connect Facebook** button on a profile's Settings page (Facebook Page section). Sign in at Facebook and choose your Page instead of copying a token from the Graph API Explorer. The first time, add the address shown under the button to your Meta app's Valid OAuth Redirect URIs.
+- Pasting a token still works as before.
