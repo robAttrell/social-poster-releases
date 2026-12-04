@@ -1,1 +1,2 @@
-- No setup step after activating: the key that protects saved credentials is looked after by the plugin, with no wp-config.php line to add. (Sites that want it in wp-config.php can still put it there.)
+- Social Poster now has its own menu in WordPress's admin (Profiles, Status, Users, App settings), and shows the app inside the admin screens.
+- A Full screen button (in the menu, and in the app's top bar) opens it on its own, as before; a WordPress link there leads back.
