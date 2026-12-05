@@ -1,4 +1,4 @@
-- New: the Library. Every profile has a Library tab for posts worth sending more than once.
-- Save a post to it with the "Also save this post to the Library" tick on the Post tab, with "Save to Library" on a post in History, or write one in the Library itself.
-- Post a library post again with one press, to the networks ticked on it, or open it in the Post tab to change or schedule it.
-- Tick "Autopost may pick this" and Autopost draws from your library posts alongside your feeds and pages, sending the one that went out longest ago and never repeating one inside your no-repeat window.
+- New: the Bluesky deck. A window of Bluesky columns side by side, each one account's Home feed, Mentions or own posts. Turn it on in App settings → Bluesky deck; a Deck link then appears at the top.
+- Like, repost or reply to any post as the column's account, or press the people button to do it as any other Bluesky account set up in your profiles.
+- Add, remove and reorder columns; each person's layout is saved, and new posts arrive by themselves.
+- Each person sees only the Bluesky accounts of the profiles they can use.
