@@ -1,2 +1,1 @@
-- New: Connect Instagram can use Meta's **Unified login**. Put the login setup's ID in App settings → Meta app, and Instagram signs in through the main Meta app, with no separate Instagram app ID and secret. These connections don't expire.
-- Without a setup ID, Connect Instagram and pasted tokens work as before.
+- Fixed: the Connect buttons (Facebook, Instagram, Threads, Mastodon, Bluesky) did nothing when pressed in Chrome. They now take you to the network's sign-in page.
