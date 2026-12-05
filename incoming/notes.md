@@ -1,1 +1,4 @@
-- Fixed: the Connect buttons (Facebook, Instagram, Threads, Mastodon, Bluesky) did nothing when pressed in Chrome. They now take you to the network's sign-in page.
+- New: the Library. Every profile has a Library tab for posts worth sending more than once.
+- Save a post to it with the "Also save this post to the Library" tick on the Post tab, with "Save to Library" on a post in History, or write one in the Library itself.
+- Post a library post again with one press, to the networks ticked on it, or open it in the Post tab to change or schedule it.
+- Tick "Autopost may pick this" and Autopost draws from your library posts alongside your feeds and pages, sending the one that went out longest ago and never repeating one inside your no-repeat window.
