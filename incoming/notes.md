@@ -1,2 +1,2 @@
-- Deck on phones: the open menu has its background again instead of showing its links over the posts.
-- Deck: opened from an iPhone's home screen, the deck now reaches the bottom of the screen instead of leaving a strip unused (from 0.4.3).
+- Deck: a new fix for the strip left unused at the bottom when the app is opened from an iPhone's home screen.
+- Deck: pressing the title of the Notifications window three times shows the phone's screen measurements, for sorting out layout problems.
