@@ -1,3 +1,1 @@
-- Deck on phones: the deck fills the whole screen, including when opened from the home screen.
-- Deck on phones: a bar along the bottom jumps between the columns of the account on screen (Home, Mentions, Notifications and so on). Pressing the one in view goes back to its top.
-- Deck on phones: the top is one row (account menu, bell, + Column, Post), and the strip under the clock is plain instead of blurred.
+- Deck: opened from an iPhone's home screen, the deck now reaches the bottom of the screen instead of leaving a strip unused.
