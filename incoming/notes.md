@@ -1,6 +1,1 @@
-- Deck: a bell at the top shows how many notifications each account hasn't seen. Pick an account to open its notifications; looking marks them as read.
-- Deck: a menu at the top shows every account's columns, or one account at a time.
-- Deck: new kinds of column: Notifications (likes, reposts and follows), one of your lists, a custom feed you have saved, and a search or hashtag.
-- Deck: press a person to open their profile in the column, with Follow and Mute.
-- Deck: the repost button now offers Quote post, and New post writes a words-only post as any account.
-- Deck: pictures open in a viewer, and video plays in the column where the browser can play it.
+- Fixed: restoring a backup into the WordPress plugin no longer brings the other install's Public URL along. The site keeps its own address, so Connect buttons, Instagram image links and the links page stay on this site.
