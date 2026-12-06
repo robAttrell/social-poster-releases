@@ -1,4 +1,2 @@
-- New: the Bluesky deck. A window of Bluesky columns side by side, each one account's Home feed, Mentions or own posts. Turn it on in App settings → Bluesky deck; a Deck link then appears at the top.
-- Like, repost or reply to any post as the column's account, or press the people button to do it as any other Bluesky account set up in your profiles.
-- Add, remove and reorder columns; each person's layout is saved, and new posts arrive by themselves.
-- Each person sees only the Bluesky accounts of the profiles they can use.
+- Deck: press a post, or a quoted post, to open its conversation in the same column: what it answers, the post, and its replies. Back returns to the feed.
+- Deck on phones: each column fills the screen, and a list at the top jumps straight to any column.
