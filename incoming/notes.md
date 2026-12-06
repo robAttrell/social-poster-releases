@@ -1,2 +1,6 @@
-- Deck: press a post, or a quoted post, to open its conversation in the same column: what it answers, the post, and its replies. Back returns to the feed.
-- Deck on phones: each column fills the screen, and a list at the top jumps straight to any column.
+- Deck: a bell at the top shows how many notifications each account hasn't seen. Pick an account to open its notifications; looking marks them as read.
+- Deck: a menu at the top shows every account's columns, or one account at a time.
+- Deck: new kinds of column: Notifications (likes, reposts and follows), one of your lists, a custom feed you have saved, and a search or hashtag.
+- Deck: press a person to open their profile in the column, with Follow and Mute.
+- Deck: the repost button now offers Quote post, and New post writes a words-only post as any account.
+- Deck: pictures open in a viewer, and video plays in the column where the browser can play it.
