@@ -1,1 +1,2 @@
-- Deck: opened from an iPhone's home screen, the deck now reaches the bottom of the screen instead of leaving a strip unused.
+- Deck on phones: the open menu has its background again instead of showing its links over the posts.
+- Deck: opened from an iPhone's home screen, the deck now reaches the bottom of the screen instead of leaving a strip unused (from 0.4.3).
