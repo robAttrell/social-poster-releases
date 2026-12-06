@@ -1,2 +1,1 @@
-- Deck: a new fix for the strip left unused at the bottom when the app is opened from an iPhone's home screen.
-- Deck: pressing the title of the Notifications window three times shows the phone's screen measurements, for sorting out layout problems.
+- Deck on phones: less spare room under the bottom bar and above the top bar, so more of the screen goes to posts.
