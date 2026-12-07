@@ -1,1 +1,1 @@
-- Phone notifications: choose when they come off the phone (App settings > Phone notifications): once that account's notifications are read in the deck, as soon as Social Poster is opened, or never.
+- App settings is split into tabs across the top (Facebook, Instagram & Threads; YouTube & Google Drive; Bluesky deck & phone notifications; Web address & privacy pages; Backups & restore). Saving a box comes back to the same tab; on phones the tabs sit in a two-column grid.
