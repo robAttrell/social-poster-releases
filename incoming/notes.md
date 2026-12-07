@@ -1,1 +1,1 @@
-- Phone notifications: under the switch in App settings, choose which Bluesky accounts and which kinds (replies, mentions, quotes, likes, reposts, new followers) send notifications.
+- Phone notifications: choose when they come off the phone (App settings > Phone notifications): once that account's notifications are read in the deck, as soon as Social Poster is opened, or never.
