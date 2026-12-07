@@ -1,1 +1,1 @@
-- Deck on phones: less spare room under the bottom bar and above the top bar, so more of the screen goes to posts.
+- Phone notifications for the Bluesky deck: a notification when one of your accounts gets a like, reply, mention, quote, repost or new follower, and the unread count on the app's icon. Turn it on in App settings > Phone notifications, then on each phone or computer from the deck's bell window. On an iPhone, open Social Poster from the Home Screen first.
