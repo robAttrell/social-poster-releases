@@ -1,1 +1,1 @@
-iPhone app (opened from the home-screen icon): the top of every page, the Bluesky deck, dialogs and the picture viewer now start just below the frosted band the iPhone draws under its clock, so the header is no longer blurred.
+iPhone app (opened from the home-screen icon): the top of every page, the Bluesky deck, dialogs and the picture viewer now start just below the frosted band the iPhone draws under its clock, so the header is no longer blurred. On phones, a deck column's arrows and refresh button are bigger and easier to see.
