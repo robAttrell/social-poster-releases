@@ -1,1 +1,2 @@
-Bluesky deck: GIFs now play inside the post instead of showing as a link. Refreshing no longer makes the column jump: only the numbers under a post are updated, and pictures and GIFs keep their space before they load. iPhone app (opened from the home-screen icon): the top bar sits about 24px higher, closer to the clock.
+- Post tab: "From Google Drive" works again. It said "Couldn't read the Drive folder: The string did not match the expected pattern." because the page never told its script where to find the folder.
+- If the folder listing ever answers with a page instead of the folder (for example after being signed out), the picker now says so plainly.
