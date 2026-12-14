@@ -1,2 +1,2 @@
-- Post tab: "From Google Drive" works again. It said "Couldn't read the Drive folder: The string did not match the expected pattern." because the page never told its script where to find the folder.
-- If the folder listing ever answers with a page instead of the folder (for example after being signed out), the picker now says so plainly.
+- App settings, Bluesky tab: choose what the app opens on, the Profiles list (as before) or the Bluesky deck. It applies to everyone on the install who can use a Bluesky account; anyone else still opens on the Profiles list.
+- With the deck chosen, the Profiles link at the top still takes you to the list.
