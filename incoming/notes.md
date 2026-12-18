@@ -1,4 +1,2 @@
-Social Poster 0.7.3
-
-- History now shows a thread (or, on Docker, a video) that is waiting to be sent, marked "sending…", instead of leaving it out until it goes.
-- Docker: very large video uploads on a slow connection are no longer cut off.
+- Results tab: Bluesky numbers no longer fail all at once ("Bluesky error (500)"). Older posts are found by the account's id, and if Bluesky refuses a group of posts, each one is asked about on its own.
+- Results tab: Facebook still counts reactions and shares when Facebook won't share comment counts (the pages_read_user_content permission), and says that comments aren't counted.
