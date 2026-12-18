@@ -1,5 +1,2 @@
-- New **Results** tab on each profile: likes, reposts, replies and quotes for posts sent to Bluesky, Mastodon, Facebook, Instagram and Threads, collected for a month after each post. Shows your best posts (with Save to Library), how each network compares, and the hours and days posts did best, with a button to use those hours for Autopost.
-- Optional tracking tags (UTM) on links, so your website's statistics show which network and campaign sent each visitor. Turn them on in the Results tab.
-- New **Campaigns** tab: pick a fundraiser, event, awareness day or launch, add its date and a few details, and it drafts the whole run of posts (kick-off, one week left, last day, thank you...). Change any of them, then schedule them or save them as drafts in the Queue.
-- **Coming up**: awareness days (international and Canadian) plus your own yearly dates. The Post tab reminds you when one is less than three weeks away.
-- Threads numbers need the threads_manage_insights permission on your Threads app, then signing in to Threads again.
+- The public **links page** ("link in bio") is back: turn it on in a profile's settings and share `yoursite/social-poster/links/your-name` (on Docker, `/links/your-name`). It lists recent posts that had a link.
+- Docker installs now run the PHP version only. The "Which version runs" box is gone from App settings, and the old Python pages can no longer be reached, which closes the two high issues from the security audit.
