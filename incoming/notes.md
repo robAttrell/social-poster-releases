@@ -1,4 +1,4 @@
-Social Poster 0.7.2
+Social Poster 0.7.3
 
-- The Docker version now runs its Video tab and YouTube sign-in in the same code as the plugin. In the plugin, the Video tab isn't available yet.
-- YouTube can be connected, reconnected and disconnected from a profile's settings page (Docker version).
+- History now shows a thread (or, on Docker, a video) that is waiting to be sent, marked "sending…", instead of leaving it out until it goes.
+- Docker: very large video uploads on a slow connection are no longer cut off.
