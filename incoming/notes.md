@@ -1,5 +1,5 @@
-Social Poster 0.7.5
+## What's new in 0.7.6
 
-- **Video on WordPress.** The Video tab now works in the plugin. Most hosts can't convert videos, so a video must already be an MP4 or MOV with H.264 or HEVC video, which is what phones make. It is sent just as it is, so anything saved in the file, such as where it was filmed, stays in it. Other formats are refused when you upload them. Videos wait in a private, randomly named folder in the site's uploads, never in the database, and are deleted once sent. The largest video is the host's upload limit.
-- Not every Discord app plays HEVC videos; History says so when one goes to Discord.
-- Docker: the Python app is gone, and Docker now runs one container. Update from App settings as usual.
+- **Announcements and launches go out in a staggered run.** The announcement goes at the time you pick, then again later that day, two days later and a week later. Every time and every post's words can still be changed.
+- **Several pictures per campaign.** Add up to 6 pictures, each with its own description. The posts take turns with them, and you can tick which pictures go on each post.
+- **Add a post.** Add an extra post to any campaign before you schedule it.
