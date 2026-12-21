@@ -1,4 +1,6 @@
-Campaigns can use pictures from Google Drive:
+Import a whole social media plan at once:
 
-- The New campaign page has the Post tab's **From Google Drive…** button next to Pictures (when Google Drive is set up under App settings).
-- Pictures picked from Drive work like ones from your computer: each gets its own description (alt text), they count toward the 6 pictures, and the posts take turns with them.
+- **Campaigns tab → Import a plan.** Upload a file of posts (JSON, or a spreadsheet saved as CSV), or paste an AI assistant's answer, and every post goes into the Queue at its own date and time, kept together as one campaign.
+- **Words for an AI assistant** on the page, ready to copy into Claude or ChatGPT. They already name the profile's networks, time zone and usual posting time, so the answer imports as it is.
+- **Templates** (JSON and spreadsheet) to download, and a table of what each field means: date, time, text, label, link, hashtags, networks, other words for one network, picture address and description.
+- **Check before anything is queued.** Each post shows its time, words, networks and anything wrong (a time gone by, no words, Instagram without a picture). Change them, untick any, then **Schedule them** or **Save as drafts**.
